@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/drawerNewSale"
+        android:title="New Sale"
+        android:icon="@android:drawable/ic_menu_add" />
+    <item
+        android:id="@+id/drawerAddEmployee"
+        android:title="Add Staff"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:visible="false" />
+    <item
+        android:id="@+id/drawerManageStaff"
+        android:title="Manage Staff"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:visible="false" />
+    <item
+        android:id="@+id/drawerManageSneakers"
+        android:title="Manage Sneakers"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:visible="false" />
+    <item
+        android:id="@+id/drawerReceipts"
+        android:title="View Receipts"
+        android:icon="@android:drawable/ic_menu_recent_history" />
+    <item
+        android:id="@+id/drawerResetPassword"
+        android:title="Reset Employee Password"
+        android:icon="@android:drawable/ic_lock_lock"
+        android:visible="false" />
+</menu>
